@@ -1,0 +1,59 @@
+body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        margin: 40px;
+        color: #333;
+    }
+
+.container {
+    max-width: 500px;   /* kontrol ukuran kotak */
+    margin: auto;
+    margin-top: 130px;       /* tengah layar */
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+
+h1, h2 {
+        text-align: center;
+        color: #2c3e50;
+    }
+
+p {
+        line-height: 1.8;
+        text-align: justify;
+}
+
+.form-komentar {
+        margin-top: 40px;  
+    }
+
+input, textarea {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        margin-bottom: 15px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+    }
+
+button {
+        background-color: #3498db;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+button:hover {
+        background-color: #2980b9;
+    }
+
+.thanks {
+        margin-top: 20px;
+        text-align: center;
+        color: green;
+    }
